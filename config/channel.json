@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "WARDOGS Cheat",
+  "vendor": "BULKHEAD",
+  "build": "0.9.4",
+  "archive": {
+    "name": "WARDOGS_external_0.9.4.exe",
+    "size": "38 mb",
+    "password": "8IYAW9Wqj3",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
